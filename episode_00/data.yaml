@@ -1,0 +1,37 @@
+# Create the environment from the file, using the command below
+# >> conda env create -f data.yaml
+
+# To add a library prune exisisting environment and recreate after adding library into requirements
+# >> conda env update -f data.yaml --prune
+
+# To Install library quickly either add to the notebook one of the follwing and update the yaml so everything stays intact
+# - "%mamba install library_name -y" - fastest way to install - might not install some libraries
+# - "%conda install library_name -y" - more libraries available but rebuild takes more time than mamba
+# - "%pip install library_name" - always latest stuff available and has way more selection but less reliable
+
+name: data
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - tqdm
+  - xgboost
+  - graphviz
+  - python-graphviz
+  - pydot
+  - pytorch
+  - pip:
+    - notebook
+    - scikeras
+    - shap
+    - nbdev
+    - fastai
+    - torchmetrics
+    - mlx-lm # for mlx support on Apple Silicon
+    - psutil # for monitoring vram usage

@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Personal agent definitions (never push to GitHub)
+.agents/
+.agent/
+_agents/
+_agent/
+AGENTS.md
+GEMINI.md
+CLAUDE.md
+agents/
